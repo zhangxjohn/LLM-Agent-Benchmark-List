@@ -82,6 +82,7 @@ In the swiftly evolving landscape of artificial intelligence, Large Language Mod
 ----------------------------
 
 #### Agent
+- [2026/11] **Replication of Agentic Security Events: Audit and Investigation (ROGUE-AI Bench).** *Mengxiao Wang et al. arXiv.* [[paper](https://arxiv.org/abs/2611.26553)] [[project page](https://github.com/jackson-cmd/rogue-ai-bench)] [[website](https://jackson-cmd.github.io/rogue-ai-bench/)] [[dataset](https://huggingface.co/datasets/jacksonwangpro1/rogue-ai-bench)]
 - [2026/11] **Accelerate Bench: Evaluating Agents for Application-Level Program Optimization.** *Bowen Liu et al. arXiv.* [[paper](https://arxiv.org/abs/2611.20882)] [[project page](https://github.com/AdAstraAbyssoque/accelerate-bench)] [[website](https://acceleratebench.com/)]
 - [2026/11] **Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction (CrossLearnBench).** *Yunzhe Wang et al. arXiv.* [[paper](https://arxiv.org/abs/2611.10439)]
 - [2026/11] **Measuring AI Agents as Teammates with Collaborative Intelligence.** *Sean Wu et al. arXiv.* [[paper](https://arxiv.org/abs/2611.02633)] [[project page](https://github.com/zou-group/collaborative-intelligence)] [[website](https://zou-group.github.io/collaborative-intelligence/)]
