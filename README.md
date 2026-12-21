@@ -47,6 +47,7 @@ In the swiftly evolving landscape of artificial intelligence, Large Language Mod
 
 #### Knowledge
 
+- [2025/06] **ESGenius: Benchmarking LLMs on Environmental, Social, and Governance (ESG) and Sustainability Knowledge.** *Chaoyue He (Nanyang Technological University) et al. EMNLP.* [[paper](https://aclanthology.org/2025.emnlp-main.739/)] [[project page](https://github.com/ANGEL-NTU/ESGenius)] [[dataset](https://huggingface.co/datasets/cy0307/ESGenius)]
 - [2023/12] **Trends in Integration of Knowledge and Large Language Models: A Survey and Taxonomy of Methods, Benchmarks, and Applications.** *Zhangyin Feng (Harbin Institute of Technology) et al. arXiv.* [[paper](https://arxiv.org/pdf/2311.05876.pdf)]
 - [2023/09] **Benchmarking Large Language Models in Retrieval-Augmented Generation.** *Jiawei Chen (CIPL) et al. arXiv.* [[paper](https://arxiv.org/pdf/2309.01431.pdf)]
 
