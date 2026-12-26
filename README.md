@@ -47,6 +47,7 @@ In the swiftly evolving landscape of artificial intelligence, Large Language Mod
 
 #### Knowledge
 
+- [2025/06] **ESGenius: Benchmarking LLMs on Environmental, Social, and Governance (ESG) and Sustainability Knowledge.** *Chaoyue He (Nanyang Technological University) et al. EMNLP.* [[paper](https://aclanthology.org/2025.emnlp-main.739/)] [[project page](https://github.com/ANGEL-NTU/ESGenius)] [[dataset](https://huggingface.co/datasets/cy0307/ESGenius)]
 - [2023/12] **Trends in Integration of Knowledge and Large Language Models: A Survey and Taxonomy of Methods, Benchmarks, and Applications.** *Zhangyin Feng (Harbin Institute of Technology) et al. arXiv.* [[paper](https://arxiv.org/pdf/2311.05876.pdf)]
 - [2023/09] **Benchmarking Large Language Models in Retrieval-Augmented Generation.** *Jiawei Chen (CIPL) et al. arXiv.* [[paper](https://arxiv.org/pdf/2309.01431.pdf)]
 
@@ -82,7 +83,10 @@ In the swiftly evolving landscape of artificial intelligence, Large Language Mod
 ----------------------------
 
 #### Agent
-- [2026/11] **OpenHaulBench: does an agent stay right over a 12-hour shift and a 5-day week, and what does it cost?** *Neil Luo (Argentic). Zenodo.* [[paper](https://doi.org/10.5281/zenodo.24608499)] [[project page](https://github.com/open-haul/open-haul-bench)]
+- [2026/12] **Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information?** *Lang Gao et al. arXiv.* [[paper](https://arxiv.org/abs/2612.04093)] [[project page](https://github.com/HeartyHaven/Bench-DoReMi)]
+- [2026/11] **Handel: Who Negotiates Best? LLM Agents, Bots and a Self-Play RL Agent in a Property-Trading Board Game.** *zorzalabs (independent).* [[project page](https://github.com/zorzalabs/handel)] [[website](https://zorzalabs.github.io/handel/)]
+- [2026/11] **Replication of Agentic Security Events: Audit and Investigation (ROGUE-AI Bench).** *Mengxiao Wang et al. arXiv.* [[paper](https://arxiv.org/abs/2611.26553)] [[project page](https://github.com/jackson-cmd/rogue-ai-bench)] [[website](https://jackson-cmd.github.io/rogue-ai-bench/)] [[dataset](https://huggingface.co/datasets/jacksonwangpro1/rogue-ai-bench)]
+- [2026/11] **OpenHaulBench: does an agent stay right over a 12-hour shift and a 5-day week, and what does it cost?** *Neil Luo (Argentic). Zenodo.* [[paper](https://doi.org/10.5281/zenodo.24608498)] [[project page](https://github.com/open-haul/open-haul-bench)]
 - [2026/11] **Accelerate Bench: Evaluating Agents for Application-Level Program Optimization.** *Bowen Liu et al. arXiv.* [[paper](https://arxiv.org/abs/2611.20882)] [[project page](https://github.com/AdAstraAbyssoque/accelerate-bench)] [[website](https://acceleratebench.com/)]
 - [2026/11] **Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction (CrossLearnBench).** *Yunzhe Wang et al. arXiv.* [[paper](https://arxiv.org/abs/2611.10439)]
 - [2026/11] **Measuring AI Agents as Teammates with Collaborative Intelligence.** *Sean Wu et al. arXiv.* [[paper](https://arxiv.org/abs/2611.02633)] [[project page](https://github.com/zou-group/collaborative-intelligence)] [[website](https://zou-group.github.io/collaborative-intelligence/)]
@@ -98,6 +102,7 @@ In the swiftly evolving landscape of artificial intelligence, Large Language Mod
 - [2026/04] **Mind the Gap Between Spatial Reasoning and Acting! Step-by-Step Evaluation of Agents With Spatial-Gym.** *Lars Benedikt Kaesberg (University of Göttingen) et al. arXiv.* [[paper](https://arxiv.org/abs/2604.09338)] [[project page](https://github.com/lkaesberg/Spatial-Gym)]
 - [2026/04] **ClawBench: Can AI Agents Complete Everyday Online Tasks?** *Ziru Yun (University of Alberta) et al. arXiv.* [[paper](https://arxiv.org/abs/2604.08523)] [[project page](https://github.com/reacher-z/ClawBench)] [[website](https://claw-bench.com)] [[dataset](https://huggingface.co/datasets/NAIL-Group/ClawBench)]
 - [2025/12] **A Benchmark for Evaluating Outcome-Driven Constraint Violations in Autonomous AI Agents (ODCV-Bench).** *Miles Q. Li (McGill University) et al. arXiv.* [[paper](https://arxiv.org/abs/2512.20798)] [[project page](https://github.com/McGill-DMaS/ODCV-Bench)]
+- [2025/10] **Dr. Bench: A Multidimensional Evaluation for Deep Research Agents, from Answers to Reports.** *Yang Yao et al. arXiv.* [[paper](https://arxiv.org/abs/2510.02190)] [[project page](https://github.com/EVIGBYEN/DrBench)]
 - [2025/08] **OdysseyBench: Evaluating LLM Agents on Long-Horizon Complex Office Application Workflows** *Weixuan Wang (University of Edinburgh, Microsoft) et al. arXiv.* [[paper](https://arxiv.org/abs/2508.09124)]
 - [2025/02] **WFGY 3.0 · Singularity Demo (BlackHole-131): Text only long horizon tension crash test for LLM agents over 131 S class problems.** *PSBigBig (independent).* [[project page](https://github.com/onestardao/WFGY)]
 - [2024/02] **Agent-Pro: Learning to Evolve via Policy-Level Reflection and Optimization** *Wenqi Zhang (Zhejiang University) et al. arXiv.* [[paper](https://arxiv.org/abs/2402.17574)] [[project page](https://github.com/zwq2018/Agent-Pro)]
